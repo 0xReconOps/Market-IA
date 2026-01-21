@@ -7,7 +7,7 @@ export function WhatsAppButton() {
     const message = encodeURIComponent(
       "Bonjour! J'aimerais en savoir plus sur vos produits digitaux."
     );
-    const phoneNumber = '237123456789';
+    const phoneNumber = '0153466206';
     window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank');
   };
 
